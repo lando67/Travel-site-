@@ -1,0 +1,50 @@
+body {
+    background-color: rgb(86, 170, 107);
+    flex-direction: column;
+    font-family: 'BBH+Sans', 'Roboto';
+}
+
+.my-images {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+
+header, footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px 30px;
+}
+
+img {
+    width: 400px;
+    margin-bottom: 20px; 
+}
+
+a {
+    text-decoration: none;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+@media (max-width: 1000px) {
+    Body {
+        background-color: rgb(35, 150, 73);
+    }
+}
+
+@media (max-width: 768px) {
+    Body {
+        background-color: rgb(18, 18, 105);
+    }
+}
